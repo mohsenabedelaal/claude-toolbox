@@ -1,6 +1,8 @@
-# claude-toolbox
+<h1 align="center">claude-toolbox</h1>
 
-![Claude toolbox pixel character](toolbox-pictures/pixel_character_white_bg.gif)
+<p align="center">
+  <img src="toolbox-pictures/pixel_character_white_bg.gif" alt="Claude toolbox pixel character" width="180" />
+</p>
 
 A lightweight Claude Code status line setup that shows live usage, cost, context usage, and git state directly in your terminal UI.
 This repository is also a growing toolbox: over time, it may include additional Claude-related tools, scripts, and workflow tricks.
